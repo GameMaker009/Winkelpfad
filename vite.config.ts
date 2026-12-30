@@ -24,9 +24,8 @@ function listDistFiles(dir: string, root: string): string[] {
 
 export default defineConfig(() => {
   return {
-    // Relative base path so the static build works under any GitHub Pages subpath
-    // (e.g. https://<user>.github.io/<repo>/) as well as on root domains.
-    base: './',
+    // Base path for GitHub Pages at https://gamemaker009.github.io/winkelpfad/
+    base: '/winkelpfad/',
     plugins: [
       react(),
       tailwindcss(),
