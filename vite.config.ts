@@ -25,7 +25,7 @@ function listDistFiles(dir: string, root: string): string[] {
 export default defineConfig(() => {
   return {
     // Base path for GitHub Pages at https://gamemaker009.github.io/winkelpfad/
-    base: '/winkelpfad/',
+    base: '/Winkelpfad/',
     plugins: [
       react(),
       tailwindcss(),
